@@ -16,13 +16,13 @@ XML and the batch log to `out/vmstest-<node>/`, and summarises them. It deletes 
 failing run would be compared instead and the test would keep failing.
 
 ## Current results (gawk 5.4.2)
-| Suite | x86-64 | Alpha | IA64 (5.4.1) |
+| Suite | x86-64 | Alpha | IA64 |
 |---|---|---|---|
 | Upstream VMS test suite (412 tests) | 388 pass, 0 fail, 24 skipped | 386 pass, 0 fail, 26 skipped | 386 pass, 0 fail, 26 skipped |
 | DCL smoke test (16 checks) | 16/16 | 16/16 | 16/16 |
 
-gawk 5.4.2 gives the same results as 5.4.1 on x86-64 and Alpha, with the same skips. It was
-not run on IA64, whose node is unavailable for now.
+gawk 5.4.2 gives the same results as 5.4.1 on x86-64 and Alpha, with the same skips. On
+IA64 (2026-11-29) the totals are those of 5.4.1; no per-test IA64 record of 5.4.1 was kept to compare.
 
 The final full run on each node failed only `beginfile1`, because `tools/push.sh` did not
 upload `test/Makefile.in`, which the test reads as a sample file; with it uploaded the test

@@ -31,17 +31,15 @@ VMS files in `vmsport/`.
 
 ## Status
 
-| | x86-64 (OpenVMS E9.2-4, VSI C 7.7) | Alpha (OpenVMS V8.4-2L2, VSI C 7.4) |
-|---|---|---|
-| Builds with upstream's MMS description | yes | yes |
-| Upstream VMS test suite (412 tests) | 388 pass, 0 fail | 386 pass, 0 fail |
-| DCL smoke test (16 checks) | 16/16 | 16/16 |
-| Kit install, smoke test of the installed image, remove | clean | clean |
-| PCSI kit ([v5.4.2-vms1](https://github.com/issinoho/vms-awk/releases/tag/v5.4.2-vms1)) | `ISSINOHO-X86VMS-GAWK-V0504-2E1-1.PCSI` | `ISSINOHO-AXPVMS-GAWK-V0504-2E1-1.PCSI` |
+| | x86-64 (OpenVMS E9.2-4, VSI C 7.7) | Alpha (OpenVMS V8.4-2L2, VSI C 7.4) | IA64 (OpenVMS V8.4-2L3, VSI C 7.4) |
+|---|---|---|---|
+| Builds with upstream's MMS description | yes | yes | yes |
+| Upstream VMS test suite (412 tests) | 388 pass, 0 fail | 386 pass, 0 fail | 386 pass, 0 fail |
+| DCL smoke test (16 checks) | 16/16 | 16/16 | 16/16 |
+| Kit install, smoke test of the installed image, remove | clean | clean | clean |
+| PCSI kit ([v5.4.2-vms1](https://github.com/issinoho/vms-awk/releases/tag/v5.4.2-vms1)) | `ISSINOHO-X86VMS-GAWK-V0504-2E1-1.PCSI` | `ISSINOHO-AXPVMS-GAWK-V0504-2E1-1.PCSI` | `ISSINOHO-I64VMS-GAWK-V0504-2E1-1.PCSI` |
 
-**IA64:** gawk 5.4.2 has no IA64 kit yet: the IA64 build node is unavailable for now. Its 5.4.1
-kit (`ISSINOHO-I64VMS-GAWK-V0504-1E1-1.PCSI`, 386 pass, 0 fail) stays in
-[v5.4.1-vms1](https://github.com/issinoho/vms-awk/releases/tag/v5.4.1-vms1).
+**IA64:** the IA64 kit was added to the 5.4.2-vms1 release on 29 November 2026.
 
 On the Alpha, upstream's MMS description builds with only informational `UNKNOWNPRAGMA`
 messages, and gawk is compiled with IEEE floating point (`/FLOAT=IEEE/IEEE_MODE=DENORM_RESULTS`,
